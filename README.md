@@ -7,6 +7,9 @@ harness — plus a Q-learning agent written from scratch. Zero dependencies.
 
 `Python 3.10+` · `Zero dependencies` · `Gymnasium-style API` · `MIT License`
 
+### ▶ Live demo: [aryangulati.github.io/rl-warehouse-env](https://aryangulati.github.io/rl-warehouse-env/)
+Train the agent live in your browser — same MDP as the Python code below.
+
 **Task:** a warehouse robot must pick up a package at (1,6) and deliver it to
 the dock at (7,7) on an 8×8 floor with shelves (blocked), spill zones (−8),
 and 10% floor slip (stochastic dynamics).
