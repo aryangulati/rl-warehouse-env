@@ -1,0 +1,26 @@
+{
+  "config": {
+    "episodes": 3000,
+    "seed": 42,
+    "shaping": true,
+    "slip": 0.1,
+    "alpha": 0.15,
+    "gamma": 0.97
+  },
+  "trained_greedy": {
+    "success_rate": 1.0,
+    "mean_return": 52.49,
+    "mean_length": 15.93,
+    "episodes": 200
+  },
+  "random_baseline": {
+    "success_rate": 0.015,
+    "mean_return": -135.9,
+    "mean_length": 79.83,
+    "episodes": 200
+  },
+  "last_100_train": {
+    "success_rate": 1,
+    "mean_return": 51.85
+  }
+}
