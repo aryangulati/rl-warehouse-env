@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-warehouse-env"
+version = "0.1.0"
+description = "WarehouseBot-v0: a custom RL environment built from scratch (MDP design, wrappers, Q-learning, contract tests) with zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aryan Gulati" }]
+keywords = ["reinforcement-learning", "rl-environment", "q-learning", "gymnasium", "mdp"]
+dependencies = []
+
+[tool.setuptools]
+py-modules = []
