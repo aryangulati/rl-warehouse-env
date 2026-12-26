@@ -72,7 +72,6 @@ tests/test_env.py      Contract, reproducibility, bump, pickup→delivery,
                        truncation, shaping, vector-env tests
 assets/                README figures (SVG)
 results/               metrics.json + trained q_table.json
-.github/workflows/     CI: tests + training smoke run (Python 3.11/3.12)
 ```
 
 ## Environment-design decisions
@@ -106,8 +105,8 @@ results/               metrics.json + trained q_table.json
    every cell, before and after carrying the package."
 4. Point at the training curve — "rolling success hits 100% by episode 184,
    under 10% slip, so the policy is robust, not memorized."
-5. "Zero dependencies, 7 contract tests, Gymnasium API, CI on every push.
-   Next step would be DQN/PPO on a pixel observation."
+5. "Zero dependencies, 7 contract tests, Gymnasium API, reproducible
+   figures. Next step would be DQN/PPO on a pixel observation."
 
 ## Extensions
 
